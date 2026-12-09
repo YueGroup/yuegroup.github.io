@@ -92,14 +92,23 @@ permalink: /news/
 
 <!--
 
-November - preprint from harsh, preprint from Masud
-
-December - Notre Dame visit, new preprint from osman, new preprint from Utkarsh, new preprint from harendar x2, nvidia grant?
+December - new preprint from osman, new preprint from Utkarsh, new preprint from harendar, new preprint from harsh, new preprint from masud
 
 Jan - Chenlu preprint
 
 March - ACS session
 -->
+
+<div class="jumbotron">
+<div class="col-md-12 col-sm-12 mx-auto text-center">
+<p class="header-month">December 2026</p>
+<p class="text">Our group received an NVIDIA Academic Grant!</p>
+<p class="text">Shuwen gives a Spotlight Oral presentation on our AdaptNTK active learning work at NeurIPS AI for Science!</p>
+<p class="text">Shuwen gives an invited seminar at the University of Notre Dame Department of Chemical and Biomolecular Engineering in Notre Dame, IN!</p>
+</div>
+</div>
+
+
 
 <div class="jumbotron">
 <div class="col-md-12 col-sm-12 mx-auto text-center">
