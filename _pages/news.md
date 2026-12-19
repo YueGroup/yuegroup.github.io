@@ -81,13 +81,9 @@ permalink: /news/
 <center><h3 id="header">News</h3></center>
 
 <div class="year-links">
-  <span class="current-year">2026</span>
+  <span class="current-year">Recent News</span>
   <span class="year-separator">|</span>
-  <a href="{{ site.baseurl }}/news/2025">2025</a>
-  <span class="year-separator">|</span>
-  <a href="{{ site.baseurl }}/news/2024">2024</a>
-  <span class="year-separator">|</span>
-  <a href="{{ site.baseurl }}/news/2023">2023</a>
+  <a href="{{ site.baseurl }}/news/older/">Older News</a>
 </div>
 
 <!--
@@ -191,42 +187,6 @@ March - ACS session
 <p class="text">We received a SPROUT Award from Cornell Duffield Engineering to fund a collaboration with Yu Zhong (Cornell MSE) and Nick Abbott (Cornell CBE)!</p>
 <p class="text">Lyndon's <a href='https://doi.org/10.1016/j.biortech.2026.134907' target="_blank" style='color: #A1CF8D;'>co-first author paper</a> on ML for predicting experimental parameters for biomass pyrolysis in collaboration with Iris Yu's group (NUS CEE) is now out in <em>Bioresource Technology</em>!</p>
 <p class="text"> Shuwen is named a <a href='https://pubs.rsc.org/dd/article/5/5/1962/1234246/First-annual-Digital-Discovery-Emerging' target="_blank" style='color: #A1CF8D;'>Digital Discovery Emerging Investigator</a>!</p>
-</div>
-</div>
-
-<div class="jumbotron">
-<div class="col-md-12 col-sm-12 mx-auto text-center">
-<p class="header-month">April 2026</p>
-<p class="text">Farewell dinner for our postdoc Osman, who will be starting a new position at LANL! </p>
-<img src="{{ site.url }}{{ site.baseurl }}/images/news_images/2026_group_dinner.jpeg" width="60%" style="margin-top: 5px; margin-bottom: 10px;" />
-<p class="text">Shuwen gives an invited seminar at the City College of New York (CCNY) Department of Chemical Engineering!</p>
-<p class="text">Shuwen gives an invited seminar at the University of Arkansas Ralph E. Martin Department of Chemical Engineering!</p>
-</div>
-</div>
-
-
-<div class="jumbotron">
-<div class="col-md-12 col-sm-12 mx-auto text-center">
-<p class="header-month">March 2026</p>
-<p class="text">Osman's <a href='https://doi.org/10.1039/D6DD00020G' target="_blank" style='color: #A1CF8D;'>paper</a> on Deep Graph Kernel Learning (DGKL) as a new efficient uncertainty quantification method is now out in <em>Digital Discovery</em>!</p>
-<p class="text">Chenlu presents a poster on bimetallic catalysts for C-N coupling at the CBE Graduate Student Symposium, CBE Open House, and Chemistry Graduate Research Symposium! </p>
-<img src="{{ site.url }}{{ site.baseurl }}/images/news_images/2026_chenlu_poster.jpeg" width="70%" style="margin-top: 5px; margin-bottom: 10px;" />
-<p class="text">Our 2026-2027 NSF ACCESS allocation has been awarded! This provides GPU and CPU resources from the San Diego Supercomputing Center (SDSC) to support our research projects!</p>
-</div>
-</div>
-
-<div class="jumbotron">
-<div class="col-md-12 col-sm-12 mx-auto text-center">
-<p class="header-month">February 2026</p>
-<p class="text">Aditi's on ML for ionic liquids is now out in <a href='https://doi.org/10.1039/D5DD00414D' target="_blank" style='color: #A1CF8D;'>Digital Discovery</a>!</p>
-</div>
-</div>
-
-<div class="jumbotron">
-<div class="col-md-12 col-sm-12 mx-auto text-center">
-<p class="header-month">January 2026</p>
-<p class="text">Shuwen was elected to the AIChE Area 1A Programming Committee!</p>
-<div style="height: 10px;"></div>
 </div>
 </div>
 

@@ -130,7 +130,7 @@ permalink: /research/
 <br/>
 <h4 id="researchtext" style="color: #E2C8A8;"><strong> Our Mission </strong></h4>
 <p style="font-size: 18px;">
-We are entering a new era of scientific discovery, where machine learning is transforming how we understand and engineer the physical world. This creates an opportunity to learn, predict, and reason about chemistry in entirely new ways. Our research combines machine learning and molecular simulation to study chemistry as it really happens - in <em>dynamic, heterogeneous, and often messy environments</em>. We pursue both new algorithms/methods and new chemical understanding.
+We are entering a new era of scientific discovery, where AI is transforming how we understand and engineer the physical world. This creates an opportunity to learn, predict, and reason about chemistry in entirely new ways. Our research combines machine learning and molecular simulation to study chemistry as it really happens - in <em>dynamic, heterogeneous, and often messy environments</em>. We pursue both new algorithms/methods and new chemical understanding.
 </p>
 </div>
 </div>
@@ -142,7 +142,7 @@ We are entering a new era of scientific discovery, where machine learning is tra
       <img src="{{ site.url }}{{ site.baseurl }}/images/research1.png" alt="Research 1" style="max-width: 300px; margin-top: 20px;" />
       <div class="research-content">
         <h4 style="color: #E2C8A8;"><strong>Physics-Aware Machine Learning</strong></h4>
-        <p style="font-size: 17px;">Machine learning models are now a routine workhorse for atomistic simulation and molecular design. The real test comes when these models are applied to complex chemical environments. Chemistry in the real world is messy and electronically complicated, and getting these systems right often requires more than just bigger models and more data. Can physical knowledge bridge this gap, and how should it be incorporated? Our group develops <em>physics-aware</em> machine learning algorithms and tools to tackle these challenges, including machine learning interatomic potentials (MLIPs), active learning strategies, and generative models for molecular simulation and design.</p>
+        <p style="font-size: 17px;">Machine learning models are now a routine workhorse for atomistic simulation and molecular design. The real test comes when these models are applied to complex chemical environments. Chemistry in the real world is messy and electronically complicated, and getting these systems right often requires more than just bigger models and more data. When do we need to build in physics to bridge this gap, and when can we let the model learn it for itself? Our group develops <em>physics-aware</em> machine learning algorithms and tools to tackle these challenges, including machine learning interatomic potentials (MLIPs), active learning strategies, and generative models for molecular simulation and design.</p>
       </div>
     </div>
   </div>
